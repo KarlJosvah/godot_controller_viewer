@@ -1,5 +1,7 @@
 # Controller Viewer
 
+![Controller Viewer screenshot](assets/cover.png)
+
 A small Godot app that visualizes live gamepad input. It displays the buttons,
 D-pad, analog sticks, and triggers, making it useful for checking controller
 behavior and stick drift.
