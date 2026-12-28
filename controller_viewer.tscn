@@ -1,0 +1,119 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://controller_viewer.gd" id="root"]
+[ext_resource type="Script" path="res://widgets/pad_button.gd" id="button"]
+[ext_resource type="Script" path="res://widgets/pad_dpad.gd" id="dpad"]
+[ext_resource type="Script" path="res://widgets/pad_stick.gd" id="stick"]
+[ext_resource type="Script" path="res://widgets/pad_trigger.gd" id="trigger"]
+
+[node name="ControllerViewer" type="Node2D"]
+script = ExtResource("root")
+
+[node name="Status" type="Label" parent="."]
+offset_left = 276.0
+offset_top = 16.0
+offset_right = 876.0
+offset_bottom = 42.0
+horizontal_alignment = 1
+
+[node name="LT" type="Node2D" parent="."]
+position = Vector2(250, 114)
+script = ExtResource("trigger")
+axis = 4
+label = "LT"
+
+[node name="RT" type="Node2D" parent="."]
+position = Vector2(902, 114)
+script = ExtResource("trigger")
+axis = 5
+label = "RT"
+
+[node name="LB" type="Node2D" parent="."]
+position = Vector2(250, 222)
+script = ExtResource("button")
+button = 9
+size = Vector2(150, 34)
+label = "LB"
+
+[node name="RB" type="Node2D" parent="."]
+position = Vector2(902, 222)
+script = ExtResource("button")
+button = 10
+size = Vector2(150, 34)
+label = "RB"
+
+[node name="LeftStick" type="Node2D" parent="."]
+position = Vector2(250, 372)
+script = ExtResource("stick")
+label = "LS"
+
+[node name="RightStick" type="Node2D" parent="."]
+position = Vector2(732, 510)
+script = ExtResource("stick")
+axis_x = 2
+axis_y = 3
+click_button = 8
+click_label = "R3"
+label = "RS"
+
+[node name="Dpad" type="Node2D" parent="."]
+position = Vector2(420, 510)
+script = ExtResource("dpad")
+label = "D-Pad"
+
+[node name="Y" type="Node2D" parent="."]
+position = Vector2(902, 302)
+script = ExtResource("button")
+button = 3
+accent = Color(0.961, 0.769, 0.192, 1)
+label = "Y"
+
+[node name="X" type="Node2D" parent="."]
+position = Vector2(832, 372)
+script = ExtResource("button")
+button = 2
+accent = Color(0.239, 0.608, 1.0, 1)
+label = "X"
+
+[node name="B" type="Node2D" parent="."]
+position = Vector2(972, 372)
+script = ExtResource("button")
+button = 1
+accent = Color(1.0, 0.302, 0.302, 1)
+label = "B"
+
+[node name="A" type="Node2D" parent="."]
+position = Vector2(902, 442)
+script = ExtResource("button")
+button = 0
+accent = Color(0.373, 0.827, 0.373, 1)
+label = "A"
+
+[node name="Guide" type="Node2D" parent="."]
+position = Vector2(576, 262)
+script = ExtResource("button")
+button = 5
+size = Vector2(60, 60)
+accent = Color(1.0, 1.0, 1.0, 1)
+label = "Guide"
+
+[node name="View" type="Node2D" parent="."]
+position = Vector2(486, 352)
+script = ExtResource("button")
+button = 4
+size = Vector2(64, 32)
+label = "View"
+
+[node name="Menu" type="Node2D" parent="."]
+position = Vector2(666, 352)
+script = ExtResource("button")
+button = 6
+size = Vector2(64, 32)
+label = "Menu"
+
+[node name="Share" type="Node2D" parent="."]
+position = Vector2(576, 400)
+script = ExtResource("button")
+button = 15
+size = Vector2(64, 32)
+label = "Share"
